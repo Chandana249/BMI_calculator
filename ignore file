@@ -1,0 +1,18 @@
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+## Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# IDE and editor folders
+.vscode/
+.idea/
